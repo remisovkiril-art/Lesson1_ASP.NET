@@ -1,0 +1,11 @@
+###
+GET https://localhost:7158/
+
+###
+POST https://localhost:7158/product
+Content-Type: application/json
+
+{
+  "Title": "Product1",
+  "Price": 200
+}
